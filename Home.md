@@ -9,6 +9,25 @@ Here's the live site !
 * SCSS
 * HTML
 * Canvas
+
+## MVP
+### Defense (User interaction) (2 days) 
+* Have a couple/few different type of projectile protection systems to purchase with gold/currency, must have sufficient monies
+* Left click on what what you want to purchase from the store and it'll be highlighted 
+* Left click on where the board where you want to place defense unit
+* Units will continually shoot out blasts, only shoots in one direction (tentative) 
+### Predator Waves (1 day) 
+* Spawning predators
+* Increasing HP of predators after a certain amount of predators have spawned
+  * example
+     * first 10 predators will have 100 hp
+     * next 10 predators will have 150 hp
+     * and so on ...
+* Predators take the same route every time
+### Tracker (0.5 days) 
+* Keeps track of monies
+* Keeps track of predators killed
+
 ## Gameplay
 * The objective of the game is to defend the farm animals from being eaten by the predators.
 * Once the game starts, predators will come in waves. Coming from the *Predators Start Position*.
@@ -20,16 +39,17 @@ Here's the live site !
 * The number of farm animals you have left is your life points. Once all your farm animals have been eaten, the game is over.
 ![gameplay](https://creatr-seed.s3.amazonaws.com/guardian_wireframe2.png)
 
-## Timeline and MVP
+## Timeline
 ### Day 1: 
 * Research and basic setup of wireframe board and instructions
 ### Day 2: (User interaction)
-* Add user functionality (Allow users to place down projectile protection on board)
-### Day 3: (Units) 
-* Set up moving predators and static farm animals
-### Day 4: (Units) 
+* Create a store that sells different defense protection
+* Allows user to select 
+### Day 3: Protection Unit
+* Placed protection unit shoots out projectiles
+### Day 4: (Predators) 
 * Set up moving predators and static farm animals
 ### Day 5:
-* Final touches on MVP if necessary, then styling
+* Adding tracker followed up with styling
 ### Weekend:
 * More styling
