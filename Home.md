@@ -31,3 +31,5 @@ Here's the live site !
 * Set up moving predators and static farm animals
 ### Day 5:
 * Final touches on MVP if necessary, then styling
+### Weekend:
+* More styling
