@@ -11,6 +11,10 @@ Here's the live site !
 * Canvas
 
 ## MVP
+### Board
+* Board has standard route
+* Valid positions where defense units are placed will be invalid for predators to walk on
+* Valid positions for predator units to move will be invalid for defense unit placement
 ### Defense (User interaction) (2 days) 
 * Have a couple/few different type of projectile protection systems to purchase with gold/currency, must have sufficient monies
 * Left click on what what you want to purchase from the store and it'll be highlighted 
@@ -40,15 +44,15 @@ Here's the live site !
 ![gameplay](https://creatr-seed.s3.amazonaws.com/guardian_wireframe2.png)
 
 ## Timeline
-### Day 1: 
+### Day 1: (Board)
 * Research and basic setup of wireframe board and instructions
-### Day 2: (User interaction)
-* Create a store that sells different defense protection
-* Allows user to select 
+### Day 2: (Predators) 
+* Set up moving predators and static farm animals
 ### Day 3: Protection Unit
 * Placed protection unit shoots out projectiles
-### Day 4: (Predators) 
-* Set up moving predators and static farm animals
+### Day 4: (User interaction)
+* Create a store that sells different defense protection
+* Allows user to select 
 ### Day 5:
 * Adding tracker followed up with styling
 ### Weekend:
