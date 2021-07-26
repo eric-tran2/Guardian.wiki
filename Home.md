@@ -52,7 +52,7 @@ Here's the live site !
 * Placed protection unit shoots out projectiles
 ### Day 4: (User interaction)
 * Create a store that sells different defense protection
-* Allows user to select 
+* Allows user to interact by left clicking and placing
 ### Day 5:
 * Adding tracker followed up with styling
 ### Weekend:
