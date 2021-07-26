@@ -27,5 +27,7 @@ Here's the live site !
 * Add user functionality (Allow users to place down projectile protection on board)
 ### Day 3: (Units) 
 * Set up moving predators and static farm animals
-### Day 4:
+### Day 4: (Units) 
+* Set up moving predators and static farm animals
+### Day 5:
 * Final touches on MVP if necessary, then styling
