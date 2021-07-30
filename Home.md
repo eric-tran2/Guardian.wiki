@@ -2,7 +2,7 @@
 Guardian is a tower defense based game where you have to protect your farm animals from hungry predators.
 
 
-Here's the live site !
+[Live site!](https://eric-tran2.github.io/Guardian/)
 
 ## Technologies
 * Javascript
